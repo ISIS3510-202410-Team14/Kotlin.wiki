@@ -12,6 +12,7 @@
 - Data analitycs - Counting people that ingress the app and counts people that access the requirements
 - Chat
 - Add University to a list of favorites for each user
+- Storing Universities images
 
  
 
