@@ -18,6 +18,9 @@
 ## Flutter
 
 # Business Questions
+Type 2 - Direct user experience improvement:
+
+How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates? (Angel Angarita)
 
 # Eventual Connectivity Strategies
 
