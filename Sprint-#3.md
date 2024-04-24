@@ -1,1 +1,1 @@
-info
+###Design solutions with eventual connectivity strategies
