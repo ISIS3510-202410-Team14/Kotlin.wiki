@@ -24,9 +24,13 @@
 How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates? (Angel Angarita)
 
 # Eventual Connectivity Strategies
+## Kotlin
 
 # Local Storage Strategy
+## Kotlin
 
 # Multi-threading Strategy
+## Kotlin
 
 # Caching Strategy
+## Kotlin
