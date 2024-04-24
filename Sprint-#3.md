@@ -5,7 +5,15 @@
 
 # List of Implemented Features 
 ## Kotlin
-- 
+- Authentication
+- Register
+- Map with live location
+- Microphone to find the exact University
+- Data analitycs - Counting people that ingress the app and counts people that access the requirements
+- Chat
+- Add University to a list of favorites for each user
+
+ 
 
 ## Flutter
 
