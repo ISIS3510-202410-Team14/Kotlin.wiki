@@ -1,1 +1,1 @@
-###Design solutions with eventual connectivity strategies
+### Design solutions with eventual connectivity strategies
