@@ -13,11 +13,12 @@
 - Map with live location: The map shows markers for various relevant locations, such as universities and educational centers in different parts of the world. In addition, the map activity incorporates functionalities related to the user's location. By activating the location option, users can see their current position on the map
 - Microphone - Voice Search: The voice search activity allows users to search using voice commands instead of manually entering text. By accessing this functionality, users can activate their device's microphone to dictate the search they want to perform.
 - University Information: This function allows you to enter the details of each university, observing information such as the requirements to apply for the exchange and the possibility of accessing its website.
-- Data analitycs - Counting people that ingress the app and counts people that access the requirements:
-- Data analitycs - Counting time 
 - Comments System:
+- Data analitycs - Counting people that ingress the app and counts people that access the requirements (BQ - Sprint 2):
+- Data analitycs - Counting time (BQ - Sprint 3)
 
 ## Flutter
+
 
 # Business Questions
 ## Kotlin
@@ -29,8 +30,13 @@ How many universities has the user favorited within the app, and can we use this
 
 # Eventual Connectivity Strategies
 ## Kotlin
-- Authenticaction Feature: 
-- Register Feature
+As it is necessary to have eventual connectivity strategies for the entire application, we will make an explanation based on its functionalities and/or views, giving details of what we applied and how it was done.
+
+- Authenticaction Feature: For login, an online first strategy is implemented, followed by a cache implementation based on the shared preferences structure. Basically, when you start the application and log in with an internet connection, this user session is saved in the cache. When the connection is lost, the user can continue browsing their session without having to log in again thanks to the information being temporarily stored in the cache. Once the connection is recovered, the user's login information is removed from the cache with the same shared preferences model.
+In the event that from the beginning of the application the user does not have an internet connection, if he tries to log in he will see a "network error" message but will have the possibility of using the next time button to navigate the application without problem.
+- Register Feature: For registration, the same strategy is followed as for authentication, in this case, if the user does not have an internet connection and tries to register in the application, when they finish completing the form and click the register button they will see a message that tells them notifies that your information was collected and that it will be processed as soon as you regain your internet connection. The registration information of the user form is saved thanks to the shared preferences structure in the temporary cache. Subsequently, as soon as the connection is recovered, the user will see a loading symbol that will indicate the processing of the information and will take them to the login so they can log in with the credentials they just entered. When this occurs, the information is automatically removed from the cache by clearing it.
+-University Information: This functionality follows an always online strategy because the information about the universities and their images are brought from the database to the home of the application and to the detailed view of each university. Taking this into account, we decided to add a favorites list associated with the registered user, in which when the user marks a university as a favorite, the related information is saved locally on the device, in such a way that, if the user loses the connection at any time You will be able to access the information of the universities that you have marked as favorites without any problem and when you recover the connection all the universities available for the exchange will be reloaded.
+- Map: 
 # Local Storage Strategy
 
 ## Kotlin
