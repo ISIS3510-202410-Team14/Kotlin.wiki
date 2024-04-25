@@ -41,14 +41,15 @@ In the event that from the beginning of the application the user does not have a
 # Local Storage Strategy
 
 ## Kotlin
--University Information: 
+-University Information: To save the information about the universities that the user has in favorites, we use the Android library called room which allows us to save the information locally on our devices. In this case, the name, image, requirements and university ID. In this way, we also guarantee that when the user does not have an internet connection they can continue using this functionality without problem.
 
 # Multi-threading Strategy
 ## Kotlin
+- Authentication/Register:
 
 # Caching Strategy
-- Authentication Feature
-- Register Feature
 ## Kotlin
+- Authentication Feature: To manage the temporary cache during authentication, the shared preferences structure is used where we store the name, email and password of the user in question to maintain the session in case the internet connection is lost. Additionally, we use a function to verify when the network is available or not, to proceed with saving the data in the cache and also deleting it when the internet connection exists.
+- Register Feature: Following the same logic applied with authentication, here we also use the shared preferences structure to save the values of the name, email and password fields of the form that the user sends. As soon as the registration button is pressed, the same function is activated to check the availability of the connection through the ConnectivityManager instance and the check is returned. If this network access capacity does not exist, the information is then saved in the temporary cache and the user is notified that it will be processed for registration as soon as the Internet connection is resumed.
 
 # Ethics
