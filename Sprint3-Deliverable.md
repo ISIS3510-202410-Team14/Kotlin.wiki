@@ -48,7 +48,7 @@ In the event that from the beginning of the application the user does not have a
 # Local Storage Strategy
 
 ## Kotlin
--University Information: To save the information about the universities that the user has in favorites, we use the Android library called room which allows us to save the information locally on our devices. In this case, the name, image, requirements and university ID. In this way, we also guarantee that when the user does not have an internet connection they can continue using this functionality without problem.
+- University Information: To save the information about the universities that the user has in favorites, we use the Android library called room which allows us to save the information locally on our devices. In this case, the name, image, requirements and university ID. In this way, we also guarantee that when the user does not have an internet connection they can continue using this functionality without problem.
 
 # Multi-threading Strategy
 ## Kotlin
