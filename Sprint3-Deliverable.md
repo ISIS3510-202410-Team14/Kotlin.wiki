@@ -52,7 +52,11 @@ In the event that from the beginning of the application the user does not have a
 
 # Multi-threading Strategy
 ## Kotlin
-- Authentication/Register:
+- Authentication/Register: For the authentication and registration functionalities, we decided to use a "thread" that runs these processes in a separate thread from the main UI thread. This is done to avoid blocking the main thread while performing heavier tasks such as authenticating with Firebase.
+Thread operation:
+Thread Start: When the user clicks the login button, a new Thread is started. This Thread is responsible for authenticating with Firebase.
+Executing Authentication: Within the Thread, we call the authentication function with firebase, to log in with the email and password provided by the user. This operation may take some time, especially if the network is slow.
+Result Handling: Once the authentication is completed (whether successful or failed), the result is handled in the Thread thread. If authentication is successful, the user is redirected to the main view. If authentication fails, an error message is displayed to the user.
 
 # Caching Strategy
 ## Kotlin
