@@ -27,7 +27,7 @@ Type 1 - App's Telemetry:
 How long is the login response time to enter the main screen of the application? (Juan Lora)
 
 Type 2 - Direct user experience improvement:
-How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates? (Angel Angarita)
+How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
 
 # Eventual Connectivity Strategies
 ## Kotlin
