@@ -17,6 +17,7 @@
 - Comments System:
 - Data analitycs - Counting people that ingress the app and counts people that access the requirements (BQ - Sprint 2):
 - Data analitycs - Counting time (BQ - Sprint 3)
+- Data Analytics - Tracking University Favorites (BQ - Sprint 3)
 
 ## Flutter
 
