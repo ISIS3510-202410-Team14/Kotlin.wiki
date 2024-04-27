@@ -49,7 +49,7 @@ In the event that from the beginning of the application the user does not have a
 # Local Storage Strategy
 
 ## Kotlin
-- University Information: To save the information about the universities that the user has in favorites, we use the Android library called room which allows us to save the information locally on our devices. In this case, the name, image, requirements and university ID. In this way, we also guarantee that when the user does not have an internet connection they can continue using this functionality without problem.
+- University Information: In the DefaultApp class of the application, Room database is initialized to manage local storage of favorited university data, ensuring robust offline access and improved performance. By storing details such as university names, images and IDs, the app allows users to access and interact with this data even without an internet connection. Changes made to data, like updating favorite statuses, are persisted locally, ensuring data integrity and consistency across app sessions. To keep the local data up-to-date with the backend, implementing a synchronization mechanism that aligns the local database with remote updates whenever the device is online could further optimize the user experience. This strategic use of Room as part of the local storage solution significantly contributes to the app’s functionality, especially in environments with unreliable internet connectivity.
 
 # Multi-threading Strategy
 ## Kotlin
