@@ -16,7 +16,7 @@
 - University Information: This function allows you to enter the details of each university, observing information such as the requirements to apply for the exchange and the possibility of accessing its website.
 - Comments System:
 - Data analitycs - Counting people that ingress the app and counts people that access the requirements (BQ - Sprint 2):
-- Data analitycs - Counting time (BQ - Sprint 3)
+- Data analitycs - Counting response time average for the login (BQ - Sprint 3)
 - Data analytics - Tracking University Favorites (BQ - Sprint 3)
 
 ## Flutter
